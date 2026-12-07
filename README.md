@@ -31,7 +31,7 @@ Nikhitha O M
 
 1. Clone the repository:
 
-   git clone https://github.com/nikhithaom/nikhithaom.git
+   git clone https://github.com/nikhithaom/University-Query-AI-Chatbot.git
 
 2. Navigate to the project folder:
 
